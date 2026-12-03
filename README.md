@@ -50,7 +50,7 @@
 <img src="https://skillicons.dev/icons?i=html,css&theme=light" />
 
 ### 🗄️ **Databases & Tools**
-<img src="https://skillicons.dev/icons?i=mongodb,github,linux&theme=light" />
+<img src="https://skillicons.dev/icons?i=mongodb,github,linux,sqlite&theme=light" />
 
 </div>
 
