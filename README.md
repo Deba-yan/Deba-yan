@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.gif" width="100%" alt="Ninja Banner">
+  <img src="./he.gif" width="100%" alt="Ninja Banner">
 </p>
 
 <h1 align="center">Hi 👋, I'm Debayan Kundu</h1>
@@ -9,10 +9,6 @@
   <img src="./2.gif" width="420" alt="Vigilante Deku">
 </p>
 
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=We%20know%20what%20we%20are,%20but%20know%20not%20what%20we%20may%20be.&author=William%20Shakespeare">
-</p>
 
 
 
